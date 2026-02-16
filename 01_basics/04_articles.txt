@@ -1,0 +1,69 @@
+What is an Article?
+
+  An article is a word that is used before a noun to indicate whether the noun is specific or general.
+  An arctile (A, An, The) gives information about the noun in the noun phrase.
+
+  It can tell us how many there are; if the article is "A" or "An" we know there is only one in exsitence. If the article is "The" it can refer to one or more than one.
+
+    1. The Definite (specific)
+    2. A, An Indefinite (general)
+
+
+    Example Sentences:
+
+      1. I saw a dog in the park. (Here, "a" indicates that it is any dog, not a specific one.)
+      2. She wants an apple. (Here, "an" indicates that it is any apple, not a specific one.)
+      3. The dog barked loudly. (Here, "the" indicates that it is a specific dog that both the speaker and listener know about.)
+      4. The apples on the table are fresh. (Here, "the" indicates specific apples that are known to both the speaker and listener.)
+      5. I need a book to read. (Here, "a" indicates any book, not a specific one.)
+      
+
+    “The” means we are talking about something specific — not just any one, but a particular one that both the speaker and listener understand.
+
+      1. The dogs in my neighborhood are noisy. → Here we mean those specific dogs (not all dogs in the world).
+      2. The sun is shining brightly today.     → Here we mean the specific sun that we all know about.
+      3. The Eiffel Tower is in Paris.          → Here we mean the specific Eiffel Tower
+      4. Dogs are loyal animals.                → No "The" Here because we're talking about dogs in general (not specific dogs).
+
+ 
+    “A” and “An” mean we are talking about something in a general way — not a specific one, but any one of that kind.
+
+      1. I saw a cat in the garden.     → Here we mean any cat (not a specific cat).
+      2. She wants an orange.           → Here we mean any orange (not a specific orange).
+      3. He is looking for a job.       → Here we mean any job (not a specific job).
+      4. An elephant is a large animal. → No "The" Here because we're talking about elephants in general (not specific elephants).
+
+
+    📘 Rule:
+      ✅ Use “the” = when you and the listener know which ones.
+      ❌ Don’t use “the” = when speaking in general.
+
+
+    Articles with uncountable nouns:
+
+      Uncountable nouns are things that we cannot count individually, such as "water," "information," or "advice."
+
+      1. The water in this bottle is cold.     → (Specific water.)
+      Water is essential for life.             → (All water in general.)
+      2. The money you gave me was not enough. → (Specific money.)
+      3. Money can’t buy happiness.            → (Money in general.)
+
+    📘 Rule:
+      ✅ Use “the” = for specific amount/type.
+      ❌ Don’t use “the” = for general idea.
+
+
+    Sometimes we don't use any article before plural nouns or uncountable nouns when we are talking about them in a general sense.
+
+      1. Dogs are friendly animals. → (General statement about all dogs.)
+      2. I love music.              → (General statement about music.)
+      3. I need some information about the event. (No article used here because "information" is uncountable.)
+      4. She gave me advice on how to improve my skills. (No article used here because "advice" is uncountable.)
+      5. Can I have a glass of water? (Here, "a" is used because we are referring to a specific glass of water, not water in general.)
+
+
+    Sometimes we use articles with adjectives:
+
+      1. She is a talented musician.                 → (Any talented musician.)
+      2. He is an honest person.                     → (Any honest person.)
+      3. The honest person returned the lost wallet. → (A specific honest person.)

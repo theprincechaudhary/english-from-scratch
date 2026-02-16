@@ -1,0 +1,184 @@
+Let's start with vowels and consonants.
+
+Vowels:
+
+  The letters A, E, I, O, U are called vowels.
+
+  Example: Apple, Elephant, Ice, Orange, Umbrella
+
+Consonants:
+
+  All the letters of the alphabet except A, E, I, O, U are called consonants.
+
+  Example: Ball, Cat, Dog, Fish, Goat
+
+
+Let's start with Singular nouns:
+
+  एकवचन संज्ञा किसी भी एक व्यक्ति, जगह, वस्तु अथवा विचार को कहते हैं |  
+  A singular noun refers only one person, place, thing, or idea.
+
+  Example: 
+
+    1. One cat    = "Ek billi"
+    2. One Dog    = "Ek kutta"
+    3. One Book   = "Ek kitaab"
+    4. One Car    = "Ek gaadi
+    6. One Tree   = "Ek ped"
+    7. One Boy    = "Ek ladka"
+    8. One Piece  = "Ek tukda"
+    9. One Forest = "Ek jungle"
+
+
+Plural Nouns:
+
+  बहुवचन संज्ञा दो या अधिक व्यक्तियों, स्थानों, वस्तुओं और विचारों का नाम बताती है।
+  A plural noun names two or more people, places, things and ideas.
+
+  Example: 
+
+    1. Some boys   = "Kuch ladke"
+    2. six forests = "Chhe jangal"
+    3. two apples  = "Do seb"
+    4. many pieces = "Kai tukde"
+
+
+Let's summarize:
+
+  Singular Noun = One person, place, thing or idea
+
+  Plural Noun = Two or more people, places, things or ideas
+
+
+
+Let's learn how to change Singular to Plural:
+
+  1. To form the plural of most nouns we simply add "s" to the end of the singular noun.
+
+     Example:
+
+       - Boy   → Boys
+       - Girl  → Girls
+       - Hair  → Hairs
+       - Trap  → Traps
+       - Door  → Doors
+       - wood  → woods
+       - Voice → Voices
+
+
+  2. If a noun ends with "s", "sh", "ch", "x" or "z", we add "es" to make it plural.
+
+      Example:
+  
+        - Bus     → Buses
+        - Brush   → Brushes
+        - Match   → Matches
+        - Box     → Boxes
+        - Buzz    → Buzzes
+        - Success → Successes
+  
+
+  3. If a word ends with "Y" then the plural of the word would depend on the letter before "Y" if it's a consonant then remove "y" and add "ies". If there is a vowel before "Y", add "s" to make it plural.
+
+      Example:
+
+        - Baby  → Babies (consonant before Y)
+        - Key   → Keys (vowel before Y)
+        - City  → Cities (consonant before Y)
+        - Boy   → Boys (vowel before Y)
+        - Lady  → Ladies (consonant before Y)
+        - Day   → Days (vowel before Y)
+
+
+  4. If a word ends with "F", "FF" or "FE", we change "F", "FF" or "FE" to "V" and add "es" to make it plural.
+
+      Example:
+
+        - Leaf  → Leaves
+        - Wolf  → Wolves
+        - Knife → Knives
+        - Shelf → Shelves
+        - Half  → Halves
+        - Calf  → Calves
+
+
+  5. There are some exception with nouns that ends with letter "F" and "FE" and it needs to be memorized.
+
+      Example:
+
+        - Roof          → Roofs
+        - Chief         → Chiefs
+        - Belief        → Beliefs
+        - Cliff         → Cliffs
+        - Proof         → Proofs
+        - safe          → safes
+        - grief         → griefs
+        - gulf          → gulfs
+        - sniff         → sniffs
+        - Handkerchief  → Handkerchiefs = "Rumal". (Pronunciation: "ˈhan-kər-CHəf")
+        - tiff          → tiffs  = "jhagra"
+        - whiff         → whiffs = "sugandh ki jhalak". (Pronunciation: "vi-ef")
+        - cafe          → cafes  = "chhota restaurant"
+
+
+  6. Words that end with "O" sometimes add "es" and sometimes add "s" to make it plural. These needs to be memorized.
+
+      Example:
+
+        - Potato   → Potatoes   = "Aloo"
+        - Echo     → Echoes     = "Goonj"
+        - Tomato   → Tomatoes   = "Tamatar"
+        - Hero     → Heroes
+        - Volcano  → Volcanoes
+        - Tornado  → Tornadoes  = "Aandhi"
+        - Photo    → Photos
+        - kilo     → kilos
+        - Memo     → Memos      = "Yaad-dasht", "Smriti", "Note"
+        - Video    → Videos
+        - Poncho   → Ponchos    = "Ek prakar ka kapda jo baarish se bachata hai"
+        - Pros     → Pros       = "Fayde"
+        - Piano    → Pianos
+        - Radio    → Radios
+        - Soprano  → Sopranos   = "Ucchi aawaz wala gayak"
+        - Zoo      → Zoos
+        - Kangaroo → Kangaroos
+
+      We can get the list of exception words ending with "O" google search term "Exceptions for plural nouns ending with O". By this way we can learn new words.
+
+
+  7. Some nouns are the same in both singular and plural forms.
+
+      Example:
+
+        - Sheep         → Sheep         = "Bhed"
+        - Deer          → Deer          = "Hiran"
+        - Fish          → Fish          = "Machhli"
+        - Fish          → Fishes        = "Machhliyaan" (when referring to different species of fish)
+        - Series        → Series        = "Shrankhla"
+        - Species       → Species       = "Prajati"
+        - Aircraft      → Aircraft      = "Vimaan"
+        - Salmon        → Salmon        = "Ek prakar ki machhli"
+        - Trout         → Trout         = "Ek prakar ki machhli"
+        - Swine         → Swine         = "Suar"
+        - Bison         → Bison         = "Ek prakar ka jangli sandh"
+        - Headquarters  → Headquarters  = "Mukhyalay"
+
+
+  8. irregular plural nouns:
+
+      Some nouns have irregular plural forms that do not follow standard rules. These need to be memorized.
+
+      Example:
+
+        - Man    → Men      = "Mard"
+        - Foot   → Feet     = "Pair"
+        - Louse  → Lice     = "Joon"
+        - Ox     → Oxen     = "Bail"
+        - Goose  → Geese    = "Hans"
+        - Die    → Dice     = "Passa"
+        - Mouse  → Mice     = "Chooha"
+        - Tooth  → Teeth    = "Daant"
+        - Woman  → Women    = "Mahila"
+        - Person → People   = "Vyakti
+        - Child  → Children = "Bachche"
+        - Cactus → Cacti    = "Ek prakar ka podha"

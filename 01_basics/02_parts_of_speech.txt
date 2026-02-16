@@ -1,0 +1,85 @@
+English parts of speech.
+
+1. Noun           - (संज्ञा) 
+2. Pronoun        - (सर्वनाम)
+3. Verb           - (क्रिया)
+4. Adjective      - (विशेषण)
+5. Adverb         - (क्रिया विशेषण)
+6. Preposition    - (संबंधबोधक)
+7. Conjunction    - (समुच्चयबोधक)
+8. Interjection   - (विस्मयादिबोधक)
+
+
+1. Noun: (संज्ञा) 
+
+  किसी भी व्यक्ति, स्थान, वस्तु अथवा विचार के नाम को संज्ञा कहते हैं।
+  (The name of any person, place, thing or idea is called noun.)
+
+  उदाहरण के लिए राहुल, टेबल, ताजमहल, दिल्ली, प्यार यह सभी संज्ञा हैं |
+  For example, Rahul, table, Taj Mahal, Delhi, love. All are nouns.
+
+
+2. Pronoun: (सर्वनाम)
+
+  सर्वनाम वह शब्द है जो संज्ञा के स्थान पर प्रयोग किया जाता है |
+  (A pronoun is a word that is used in place of a noun.)
+
+  उदाहरण के लिए, वह, यह, मैं, तुम यह सभी सर्वनाम हैं |
+  For example, He, She, I, You. All are pronouns.
+
+
+3. Verb: (क्रिया)
+  क्रिया वह शब्द है जो किसी कार्य को दर्शाता है |
+  (A verb is a word that shows an action, it's a doing word.)
+
+  उदाहरण के लिए, दौड़ना, खाना, पीना, सोना यह सभी क्रिया हैं |
+  For example, run, eat, drink, sleep. All are verbs.
+
+
+4. Adjective: (विशेषण)
+
+  विशेषण वह शब्द है जो संज्ञा या सर्वनाम की विशेषता बताता है |
+  (An adjective is a word that describes a noun or pronoun. It's a describer word.)
+
+  उदाहरण के लिए, बड़ा, सुंदर, लाल, तेज यह सभी विशेषण हैं |
+  For example, big, beautiful, red, fast. All are adjectives.
+
+
+5. Adverb: (क्रिया विशेषण)
+
+  क्रिया विशेषण वह शब्द है जो क्रिया की विशेषता या अन्य क्रिया की विशेषता को बताता है |
+  (An adverb is a word that describes a verb, adjective, or other adverb in a sentence.)
+
+  उदाहरण के लिए, जल्दी, धीरे, बहुत, यहाँ यह सभी क्रिया विशेषण हैं |
+  For example, quickly, slowly, very, here. All are adverbs.
+
+
+6. Preposition: (संबंधबोधक)
+
+  संबंधबोधक वह शब्द है जो संज्ञा अथवा सर्वनाम के साथ संबंध दर्शाता है |
+  (A preposition is a word that shows the relationship between a noun or pronoun and other words in a sentence.)
+
+  उदाहरण के लिए, में, पर, के साथ, के लिए यह सभी संबंधबोधक हैं |
+  For example, in, on, with, for. All are prepositions.
+
+
+7. Conjunction: (समुच्चयबोधक)
+
+  समुच्चयबोधक वह शब्द है जो शब्दों, वाक्यांशों या वाक्यों को जोड़ता है |
+  (A conjunction is a word that connects words, phrases, or clauses.)
+
+  उदाहरण के लिए, और, लेकिन, क्योंकि, या यह सभी समुच्चयबोधक हैं |
+  For example, and, but, because, or. All are conjunctions.
+
+
+8. Interjection: (विस्मयादिबोधक)
+
+  वह वाक्य जिसमें शब्दों के साथ विस्मयादिबोधक चिन्ह का प्रयोग किया जाता है, विस्मयादिबोधक चिह्न कहलाता है |
+  (The sentence which uses exclamatory mark with the words are known as interjection.)
+
+  उदाहरण के लिए, वाह!, ओह!, अरे!, हाय! यह सभी विस्मयादिबोधक हैं |
+  For example, wow!, oh!, hey!, ouch!. All are interjections.
+
+
+ये थे अंग्रेजी भाषा के आठ मुख्य भाग | इन्हें समझना और सsही तरीके से उपयोग करना भाषा सीखने में बहुत मददगार होता है |
+These were the eight main parts of speech in English. Understanding and using them correctly is very helpful in learning the language.
